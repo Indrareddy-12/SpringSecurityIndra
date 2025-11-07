@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: SecurityProjectIndra
+
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1521:xe
+    username: security
+    password: system
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 9900
+
+jwt:
+  secret-key: cab145865c07174357a3f1b3ec1e13609b80c50e1dad08a2183ec515f9ad5ab3
